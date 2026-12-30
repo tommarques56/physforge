@@ -1,0 +1,10 @@
+{
+  "solver": "thermal_3d",
+  "gpu": "AMD Radeon RX 7900 XT",
+  "params": 352179,
+  "val_rel_l2_pct": 20.88,
+  "numerical_single_ms": 117.1,
+  "ai_single_ms": 5.48,
+  "speedup": 21.4,
+  "train_sec": 245.9
+}

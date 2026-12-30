@@ -1,0 +1,29 @@
+[package]
+name = "physforge-cae"
+version = "1.0.0"
+edition = "2021"
+description = "PhysForge CAE — Commercial Multiphysics & AI Neural Operator Engineering Workbench"
+
+[[bin]]
+name = "physforge"
+path = "src/main.rs"
+
+[dependencies]
+eframe = { version = "0.31", default-features = false, features = ["default_fonts", "wgpu", "accesskit"] }
+egui = "0.31"
+egui_plot = "0.31"
+glam = "0.29"
+bytemuck = { version = "1.21", features = ["derive"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+ureq = { version = "2.12", features = ["json"] }
+gltf = { version = "1.4", features = ["extras", "names"] }
+meshopt = "0.4"
+stl_io = "0.8"
+tobj = "4.0"
+rfd = "0.15"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1

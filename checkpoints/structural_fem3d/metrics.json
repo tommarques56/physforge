@@ -1,0 +1,10 @@
+{
+  "solver": "structural_fem3d",
+  "gpu": "AMD Radeon RX 7900 XT",
+  "params": 380407,
+  "val_rel_l2_pct": 42.37,
+  "numerical_single_ms": 71.6,
+  "ai_single_ms": 15.65,
+  "speedup": 4.6,
+  "train_sec": 281.0
+}

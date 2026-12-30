@@ -1,0 +1,82 @@
+[
+  {
+    "asset": "engineComponent_turbocompressor_a01",
+    "label": "Turbocompresseur",
+    "icon": "\ud83c\udf00",
+    "category": "engineComponent",
+    "triangles": 362825,
+    "size_mb": 2.16,
+    "url": "/static/models/engineComponent_turbocompressor_a01.glb",
+    "license": "CC-BY-4.0"
+  },
+  {
+    "asset": "engineComponent_water_pump_a01",
+    "label": "Pompe \u00e0 Eau",
+    "icon": "\ud83d\udca7",
+    "category": "engineComponent",
+    "triangles": 136372,
+    "size_mb": 0.94,
+    "url": "/static/models/engineComponent_water_pump_a01.glb",
+    "license": "CC-BY-4.0"
+  },
+  {
+    "asset": "climate_shopFan_floorAxial_a01",
+    "label": "Ventilateur Axial",
+    "icon": "\ud83d\udca8",
+    "category": "climate",
+    "triangles": 229022,
+    "size_mb": 1.66,
+    "url": "/static/models/climate_shopFan_floorAxial_a01.glb",
+    "license": "CC-BY-4.0"
+  },
+  {
+    "asset": "fireExtinguisher_abc_a03",
+    "label": "Extincteur",
+    "icon": "\ud83e\uddef",
+    "category": "fireExtinguisher",
+    "triangles": 109112,
+    "size_mb": 0.85,
+    "url": "/static/models/fireExtinguisher_abc_a03.glb",
+    "license": "CC-BY-4.0"
+  },
+  {
+    "asset": "ppe_helmet_hardHat_a01",
+    "label": "Casque Industriel",
+    "icon": "\u26d1\ufe0f",
+    "category": "ppe",
+    "triangles": 107260,
+    "size_mb": 1.05,
+    "url": "/static/models/ppe_helmet_hardHat_a01.glb",
+    "license": "CC-BY-4.0"
+  },
+  {
+    "asset": "engineComponent_flywheel_a01",
+    "label": "Volant Moteur",
+    "icon": "\u2699\ufe0f",
+    "category": "engineComponent",
+    "triangles": 106160,
+    "size_mb": 0.74,
+    "url": "/static/models/engineComponent_flywheel_a01.glb",
+    "license": "CC-BY-4.0"
+  },
+  {
+    "asset": "warehouse_barrel_plastic_a01",
+    "label": "Baril Industriel",
+    "icon": "\ud83d\udee2\ufe0f",
+    "category": "warehouse",
+    "triangles": 21800,
+    "size_mb": 0.37,
+    "url": "/static/models/warehouse_barrel_plastic_a01.glb",
+    "license": "CC-BY-4.0"
+  },
+  {
+    "asset": "vehicle_forklift_orange_a01",
+    "label": "Chariot \u00c9l\u00e9vateur",
+    "icon": "\ud83d\ude9c",
+    "category": "vehicle",
+    "triangles": 329976,
+    "size_mb": 2.55,
+    "url": "/static/models/vehicle_forklift_orange_a01.glb",
+    "license": "CC-BY-4.0"
+  }
+]

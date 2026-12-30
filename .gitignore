@@ -1,0 +1,22 @@
+# Python caches
+__pycache__/
+*.py[cod]
+.venv/
+
+# Regenerated runtime SDF caches
+assets/models/*.sdf.npy
+
+# Rust intermediate build artifacts (keep compiled release physforge.exe!)
+app/target/debug/
+app/target/release/build/
+app/target/release/deps/
+app/target/release/examples/
+app/target/release/incremental/
+app/target/release/.fingerprint/
+app/target/release/*.d
+app/target/release/*.pdb
+!app/target/release/physforge.exe
+
+# OS junk
+.DS_Store
+Thumbs.db
